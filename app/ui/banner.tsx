@@ -6,16 +6,17 @@ export default function Banner() {
       <span className="mx-auto flex flex-col text-center items-center gap-3">
         <div className="relative w-32 h-5 md:w-48 md:h-7">
           <Image
-            className="dark:invert"
+            className="object-contain dark:invert"
             src="/branding/STARI-logo.png"
             alt="STARI LOGO"
             fill
+            sizes="(min-width: 768px) 192px, 128px"
             priority
           />
         </div>
 
         <span className="text-sm">
-          St Andrews Rocketry
+          St Andrews Rocketry Initiative
         </span>
         <div className="w-[50vw] h-[0.1vh] mt-1 bg-foreground mx-auto"></div>
       </span>
