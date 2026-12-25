@@ -1,3 +1,5 @@
+# STARI Web App
+
 The official website of the St Andrews Aerospace Initiative (STARI).
 
 ## Deploying Locally
