@@ -1,7 +1,8 @@
 # STARI Web App
 
 The official website of the St Andrews Aerospace Initiative (STARI).
-Available [here](https://stari-aerospace.com)
+
+Accessible from [stari-aerospace.com](https://stari-aerospace.com)
 
 ## Deploying Locally
 
