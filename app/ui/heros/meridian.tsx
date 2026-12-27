@@ -18,7 +18,8 @@ import LinkButton from "../primitive/link-button";
 import PageContent from "../structural/page-content";
 import HeroDiv from "../structural/hero-div";
 import { sponsors } from "@/lib/static/sponsors";
-import clsx from "clsx";
+import Image from "next/image";
+import photo from "@/public/branding/CircuitryFinished.jpeg";
 import Parallax from "../effects/parallax";
 import Stagger from "../effects/stagger";
 
@@ -77,11 +78,12 @@ export default function Meridian() {
       <div className="flex flex-col md:flex-row justify-center gap-10 md:py-8">
         <div className="flex-3/5">
           <motion.div
+            className="h-full"
             initial={{opacity: 0, translateY:100}}
             whileInView={{opacity: 1, translateY:0}}
             transition={{duration: 0.5}}
             viewport={{ once: true}}>
-            <Card className="relative pt-0 w-full">
+            <Card className="relative pt-0 w-full h-full">
               <img
                 src="/branding/moon.jpg"
                 alt="Event cover"
@@ -92,7 +94,7 @@ export default function Meridian() {
                 <CardDescription>STARI | Founded 2025, St Andrews, Scotland</CardDescription>
               </CardHeader>
               <Separator/>
-              <CardContent className="text-left">
+              <CardContent className="flex-1 text-left">
                 Meridian is the flagship project of STARI (the St Andrews Rocketry Initiative). STARI is a student-led organization created with the goal of producing high-performance aerospace technology.
                 <br/><br/>
                 Meridian will function as a preliminary testing vehicle and the gateway to more advanced future developments. We soon hope to compete in national rocketry competitions.
@@ -147,7 +149,12 @@ export default function Meridian() {
               </Card>
             </motion.div>
           </Stagger>
-          <EarthIcon className="hidden md:block max-w-100 h-auto w-full"/>
+          <Image
+            src={photo}
+            alt="Meridian rocket circuit board by STARI, the St Andrews Rocketry Initiative"
+            sizes="(min-width: 768px) 400px, 1px"
+            className="hidden md:block max-w-100 h-auto w-full aspect-square object-cover rounded-xl ring-1"
+          />
         </div>
       </div>
       

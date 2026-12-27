@@ -7,8 +7,15 @@ import { Menu } from "@/app/ui/menu";
 import Footer from "@/app/ui/footer";
 
 export const metadata: Metadata = {
-  title: "STARI",
-  description: "STARI Web Portal",
+  title: "STARI - The St Andrews Rocketry Initiative",
+  description: "STARI is the St Andrews Rocketry Initiative. We are a student-led group working on custom aerospace solutions with custom hardware.",
+  openGraph: {
+    siteName: 'The St Andrews Rocketry Initiative',
+    title: 'STARI - The St Andrews Rocketry Initiative',
+    description:
+      'STARI is the St Andrews Rocketry Initiative. We are a student-led group working on custom aerospace solutions with custom hardware.',
+    url: 'https://www.stari-aerospace.com',
+  },
 };
 
 export default function RootLayout({
