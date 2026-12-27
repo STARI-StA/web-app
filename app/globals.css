@@ -84,9 +84,6 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@theme {
-}
-
 @keyframes blink {
   0%,100% {
     opacity: 1;

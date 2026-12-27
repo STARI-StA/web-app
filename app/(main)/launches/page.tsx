@@ -1,6 +1,6 @@
-import PageContent from "../ui/structural/page-content";
-import Prose from "../ui/primitive/prose";
-import { bungee } from "../ui/fonts";
+import PageContent from "@/app/ui/structural/page-content";
+import Prose from "@/app/ui/primitive/prose";
+import { bungee } from "@/app/ui/fonts";
 import { Separator } from "@/components/ui/separator";
 import { neon } from "@neondatabase/serverless";
 import {

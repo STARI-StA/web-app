@@ -1,11 +1,11 @@
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { bungee } from "../ui/fonts";
-import Prose from "../ui/primitive/prose";
+import { bungee } from "@/app/ui/fonts";
+import Prose from "@/app/ui/primitive/prose";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { members } from "@/lib/static/members";
 import { Separator } from "@/components/ui/separator";
 import { Users } from "lucide-react";
-import PageContent from "../ui/structural/page-content";
+import PageContent from "@/app/ui/structural/page-content";
 
 
 export default function Page() {

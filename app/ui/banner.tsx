@@ -11,7 +11,6 @@ export default function Banner() {
             alt="STARI LOGO"
             fill
             sizes="(min-width: 768px) 192px, 128px"
-            priority
           />
         </div>
 

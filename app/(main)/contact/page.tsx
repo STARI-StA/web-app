@@ -1,5 +1,5 @@
 import { Wrench } from "lucide-react"
-import LinkButton from "../ui/primitive/link-button"
+import LinkButton from "@/app/ui/primitive/link-button"
  
 export default function Page() {
   return (
