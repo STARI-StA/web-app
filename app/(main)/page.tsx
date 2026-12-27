@@ -1,4 +1,4 @@
-import Meridian from "./ui/heros/meridian";
+import Meridian from "@/app/ui/heros/meridian";
 
 export default function Home() {
   return (

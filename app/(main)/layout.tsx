@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { inter } from "@/app/ui/fonts";
 
-import "./globals.css";
-import Banner from "./ui/banner";
-import { Menu } from "./ui/menu";
-import Footer from "./ui/footer";
+import "@/app/globals.css";
+import Banner from "@/app/ui/banner";
+import { Menu } from "@/app/ui/menu";
+import Footer from "@/app/ui/footer";
 
 export const metadata: Metadata = {
   title: "STARI",

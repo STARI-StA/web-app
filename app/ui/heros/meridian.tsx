@@ -53,7 +53,10 @@ export default function Meridian() {
 
               </div>
             </div>
-            <Parallax angle={0} className="mt-auto relative" cutoff="100%" range={-200}>
+
+            {
+              //<Parallax angle={0} className="mt-auto relative" cutoff="100%" range={-200}> 
+            }
               <h4 className="mt-auto relative">
                 St Andrews premier rocket development project
                 <br/>
@@ -64,7 +67,9 @@ export default function Meridian() {
                   </span>
                 </RotatingTextContainer>
               </h4>
-            </Parallax>
+            {
+              //</Parallax>
+            }
           </div>
         </Prose>
       </HeroDiv>
